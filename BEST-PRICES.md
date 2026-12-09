@@ -1,6 +1,6 @@
 # Nintendo Switch eShop - Pat's Price Watch
 
-_Updated 09-12-2026 02:14_
+_Updated 09-12-2026 08:14_
 
 ## Donkey Kong Country Returns HD
 
